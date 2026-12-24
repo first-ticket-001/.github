@@ -13,7 +13,7 @@ First Ticket은 **매크로 없이, 정각 접속자 모두가 동등하게 경�
 
 개발 기간: 2026.04.16 ~ 2026.05.20
 
-[![Repositories](https://img.shields.io/badge/Repositories-View-181717?style=for-the-badge&logo=github)](https://github.com/orgs/first-ticket/repositories)
+[![Repositories](https://img.shields.io/badge/Repositories-View-181717?style=for-the-badge&logo=github)](https://github.com/orgs/first-ticket-001/repositories)
 
 </div>
 
