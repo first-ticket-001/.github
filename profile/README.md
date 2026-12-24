@@ -138,16 +138,16 @@ First Ticket은 **매크로 없이, 정각 접속자 모두가 동등하게 경�
 
 | 서비스 | 역할 | 레포 |
 |---|---|---|
-| 🚪 **Gateway Server** | 단일 진입점, JWT 서명 검증, Caffeine L1 캐시, Circuit Breaker | [Gateway Server](https://github.com/first-ticket/gateway-server) |
-| 🧭 **Eureka Server** | 서비스 디스커버리 | [Eureka Server](https://github.com/first-ticket/eureka-server) |
-| ⚙️ **Config Server** | 중앙 집중 설정 관리 (Git + 암호화) | [Config Server](https://github.com/first-ticket/config-server) |
-| 👤 **User Service** | 회원, 인증(Keycloak), Token Rotation, HOST 권한 | [User Service](https://github.com/first-ticket/user-service) |
-| 🏛️ **Venue Service** | 공연장 · 구역 · 좌석 구조 관리 | [Venue Service](https://github.com/first-ticket/venue-service) |
-| 🎭 **Program Service** | 공연/스케줄/가격등급 등록 및 상태 머신 | [Program Service](https://github.com/first-ticket/program-service) |
-| 🎟️ **Queue Service** | Redis 기반 대기열, Adaptive Polling, 예매 입장 토큰 발급 | [Queue Service](https://github.com/first-ticket/queue-service) |
-| 💺 **Booking Service** | 좌석 선점(Redisson) + 예매 Saga 오케스트레이터 | [Booking Service](https://github.com/first-ticket/booking-service) |
-| 💳 **Payment Service** | Toss Payments 연동, 결제 상태 머신, Outbox | [Payment Service](https://github.com/first-ticket/payment-service) |
-| 📦 **Common Modules** | `common` / `common-jpa` / `common-messaging` | [common](https://github.com/first-ticket/common), [common-jpa](https://github.com/first-ticket/common), [common-messaging](https://github.com/first-ticket/common-messaging) |
+| 🚪 **Gateway Server** | 단일 진입점, JWT 서명 검증, Caffeine L1 캐시, Circuit Breaker | [Gateway Server](https://github.com/first-ticket-001/gateway-server) |
+| 🧭 **Eureka Server** | 서비스 디스커버리 | [Eureka Server](https://github.com/first-ticket-001/eureka-server) |
+| ⚙️ **Config Server** | 중앙 집중 설정 관리 (Git + 암호화) | [Config Server](https://github.com/first-ticket-001/config-server) |
+| 👤 **User Service** | 회원, 인증(Keycloak), Token Rotation, HOST 권한 | [User Service](https://github.com/first-ticket-001/user-service) |
+| 🏛️ **Venue Service** | 공연장 · 구역 · 좌석 구조 관리 | [Venue Service](https://github.com/first-ticket-001/venue-service) |
+| 🎭 **Program Service** | 공연/스케줄/가격등급 등록 및 상태 머신 | [Program Service](https://github.com/first-ticket-001/program-service) |
+| 🎟️ **Queue Service** | Redis 기반 대기열, Adaptive Polling, 예매 입장 토큰 발급 | [Queue Service](https://github.com/first-ticket-001/queue-service) |
+| 💺 **Booking Service** | 좌석 선점(Redisson) + 예매 Saga 오케스트레이터 | [Booking Service](https://github.com/first-ticket-001/booking-service) |
+| 💳 **Payment Service** | Toss Payments 연동, 결제 상태 머신, Outbox | [Payment Service](https://github.com/first-ticket-001/payment-service) |
+| 📦 **Common Modules** | `common` / `common-jpa` / `common-messaging` | [common](https://github.com/first-ticket-001/common), [common-jpa](https://github.com/first-ticket-001/common), [common-messaging](https://github.com/first-ticket-001/common-messaging) |
 
 ---
 
