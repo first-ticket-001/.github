@@ -63,7 +63,7 @@
 | `▶️ test` | 테스트 코드 추가/수정 |
 
 > 새 서비스 레포 생성 후 Action에서 Sync Labels to All Repos Workflow를 실행하면 해당 레포와 라벨이 동기화됩니다. </br>
-> 라벨 동기화 액션 링크 : https://github.com/first-ticket/.github/actions
+> 라벨 동기화 액션 링크 : https://github.com/first-ticket-001/.github/actions
 
 ---
 
