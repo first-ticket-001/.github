@@ -1,4 +1,4 @@
-# first-ticket / .github
+# first-ticket-001 / .github
 
 > **First-ticket** Organization의 GitHub 설정 및 이슈·PR 템플릿을 중앙 관리하는 레포지토리입니다.
 > 이 repository에 등록된 템플릿은 **Organization 내 모든 서비스 레포에 자동 적용**됩니다.
@@ -8,7 +8,7 @@
 ## 📁 디렉토리 구조
 
 ```
-## first-ticket Organization/.github repository 내부 구조
+## first-ticket-001 Organization/.github repository 내부 구조
 
 .github/
 ├── PULL_REQUEST_TEMPLATE.md     # PR 생성 시 자동 적용되는 템플릿
